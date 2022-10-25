@@ -1,4 +1,4 @@
-Welcome to the BTAdAppProject-10 wiki!
+## 일자별 회의록
 
 |일자|링크|
 |---|---|
